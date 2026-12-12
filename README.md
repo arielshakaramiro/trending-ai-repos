@@ -34,7 +34,7 @@ Every morning a GitHub Actions workflow reads the GitHub trending page, looks up
 - AI share of all trending slots: **71%** (-2 pts vs last week)
 - Dominant language: **Python** (41% of AI repos)
 - Rising topics: `ai-agents` (+6), `codex` (+6), `claude` (+5), `claude-code` (+5), `developer-tools` (+4)
-- New this week: `developer-tools`, `opencode`, `coding-agents`, `multi-agent`, `agentic-ai`, `plugins`
+- New this week: `developer-tools`, `opencode`, `coding-agents`, `plugins`, `multi-agent`, `agentic-ai`
 
 #### Languages
 
@@ -65,8 +65,8 @@ Every morning a GitHub Actions workflow reads the GitHub trending page, looks up
 | `agents` | 5 |
 | `developer-tools` | 4 |
 | `mcp-server` | 4 |
-| `self-hosted` | 3 |
 | `openai` | 3 |
+| `self-hosted` | 3 |
 | `ai-agent` | 3 |
 
 #### Most persistent AI repos
