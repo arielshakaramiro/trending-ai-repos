@@ -50,17 +50,17 @@ Every morning a GitHub Actions workflow reads the GitHub trending page, looks up
 | Topic | Repos this week |
 |---|--:|
 | `claude-code` | 3 |
-| `mcp` | 2 |
 | `ai-agents` | 2 |
-| `skills` | 2 |
-| `codex` | 2 |
+| `mcp` | 2 |
 | `claude` | 2 |
+| `codex` | 2 |
+| `skills` | 2 |
 | `ai-agent` | 2 |
 | `pentesting` | 2 |
 | `cybersecurity` | 2 |
 | `ai-penetration-testing` | 2 |
-| `openai` | 2 |
 | `chatgpt` | 2 |
+| `openai` | 2 |
 
 #### Most persistent AI repos
 
