@@ -7,31 +7,32 @@ Every morning a GitHub Actions workflow reads the GitHub trending page, looks up
 ## Live view
 
 <!-- TRACKER_START -->
-### 🔥 AI repos trending today · 2026-12-19
+### 🔥 AI repos trending today · 2026-12-20
 
-10 of 13 trending repositories are AI-related.
+10 of 14 trending repositories are AI-related.
 
 | # | Repo | Language | ⭐ today | ⭐ total | Topics |
 |--:|---|---|--:|--:|---|
-| 1 | [mattpocock/skills](https://github.com/mattpocock/skills)<br><sub>Sponsor Star mattpocock / skills Skills for Real Engineers. Straight from my .agents direc…</sub> | Shell | 1,243 | 352,341 | – |
-| 2 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)<br><sub>Sponsor Star Leonxlnx / cinetic Cinematic launch films and motion design from code, direct…</sub> | TypeScript | 677 | 4,358 | `agent-skills` `claude-code` `claude-skills` `launch-video` |
-| 3 | [openai/plugins](https://github.com/openai/plugins)<br><sub>Star openai / plugins OpenAI Plugins</sub> | JavaScript | 1,136 | 12,122 | – |
-| 5 | [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills)<br><sub>Star google-gemini / gemini-skills Skills for the Gemini API, SDK and model/agent interact…</sub> | Python | 718 | 6,706 | `gemini` `gemini-api` `skills` |
-| 7 | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)<br><sub>Star shanraisshan / claude-code-best-practice from vibe coding to agentic engineering - pr…</sub> | HTML | 1,184 | 73,793 | `agentic-ai` `agentic-coding` `agentic-engineering` `agentic-workflow` |
-| 8 | [obra/superpowers](https://github.com/obra/superpowers)<br><sub>Sponsor Star obra / superpowers An agentic skills framework & software development methodo…</sub> | Shell | 712 | 340,566 | `ai` `brainstorming` `coding` `obra` |
-| 9 | [unitycatalog/unitycatalog](https://github.com/unitycatalog/unitycatalog)<br><sub>Star unitycatalog / unitycatalog Open, Multi-modal Catalog for Data & AI</sub> | Java | 68 | 4,124 | `apache-iceberg` `apache-spark` `catalog-managed-tables` `delta-lake` |
-| 10 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog)<br><sub>Sponsor Star fastrepl / anarlog Open-source, local-first AI notepad for private meetings. …</sub> | Rust | 24 | 10,714 | `ai-notetaker` `byok` `gpui` `local-first` |
-| 12 | [vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend)<br><sub>Sponsor Star vllm-project / vllm-ascend Community maintained hardware plugin for vLLM on H…</sub> | Python | 22 | 3,530 | `inference` `llm` `llm-serving` `llmops` |
-| 13 | [NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo)<br><sub>Star NVIDIA / physicsnemo PhysicsNeMo is an open-source framework for researching, impleme…</sub> | Python | 38 | 3,892 | `cfd` `deep-learning` `machine-learning` `nvidia-gpu` |
+| 2 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)<br><sub>Sponsor Star Leonxlnx / cinetic Cinematic launch films and motion design from code, direct…</sub> | TypeScript | 1,319 | 5,703 | `agent-skills` `claude-code` `claude-skills` `launch-video` |
+| 3 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)<br><sub>Sponsor Star sickn33 / agentic-awesome-skills 3,823+ reusable AI agent skills for Claude C…</sub> | Python | 91 | 52,322 | `agent-skills` `agentic-skills` `ai-agent-skills` `ai-agents` |
+| 4 | [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core)<br><sub>Sponsor Star HiveForensics-AI / knolo-core The open framework AI agents use to share knowl…</sub> | JavaScript | 21 | 552 | `agent-skills` `ai-agents` `deterministic-search` `gemini-cli-extension` |
+| 5 | [mattpocock/skills](https://github.com/mattpocock/skills)<br><sub>Sponsor Star mattpocock / skills Skills for Real Engineers. Straight from my .agents direc…</sub> | Shell | 1,170 | 353,286 | – |
+| 7 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog)<br><sub>Sponsor Star fastrepl / anarlog Open-source, local-first AI notepad for private meetings. …</sub> | Rust | 595 | 11,241 | `ai-notetaker` `byok` `gpui` `local-first` |
+| 8 | [NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo)<br><sub>Star NVIDIA / physicsnemo PhysicsNeMo is an open-source framework for researching, impleme…</sub> | Python | 304 | 4,209 | `cfd` `deep-learning` `machine-learning` `nvidia-gpu` |
+| 9 | [antirez/ds4](https://github.com/antirez/ds4)<br><sub>Star antirez / ds4 DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROC…</sub> | C | 77 | 24,920 | – |
+| 10 | [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai)<br><sub>Star 0x4m4 / hexstrike-ai HexStrike AI MCP Agents is an advanced MCP server that lets AI a…</sub> | Python | 299 | 15,904 | `0x4m4` `ai` `ai-agents` `ai-cybersecurity` |
+| 13 | [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills)<br><sub>Star google-gemini / gemini-skills Skills for the Gemini API, SDK and model/agent interact…</sub> | Python | 464 | 7,249 | `gemini` `gemini-api` `skills` |
+| 14 | [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)<br><sub>Star HKUDS / Vibe-Trading "Vibe-Trading: Your Personal Trading Agent"</sub> | Python | 78 | 40,876 | `ai-agent` `algorithmic-trading` `backtesting` `fintech` |
 
 ### 📊 This week so far · 2026-W51
 
 #### Summary
 
-- **22** distinct AI repos trended over 5 day(s) (last week: 32)
-- AI share of all trending slots: **68%** (-4 pts vs last week)
-- Dominant language: **Python** (36% of AI repos)
-- Rising topics: `skills` (+1)
+- **27** distinct AI repos trended over 6 day(s) (last week: 32)
+- AI share of all trending slots: **69%** (-3 pts vs last week)
+- Dominant language: **Python** (41% of AI repos)
+- Rising topics: `claude-code-skills` (+2), `mcp` (+2), `agent-skills` (+1), `ai-penetration-testing` (+1), `antigravity` (+1)
+- New this week: `claude-code-skills`
 
 #### Languages
 
@@ -39,16 +40,16 @@ Every morning a GitHub Actions workflow reads the GitHub trending page, looks up
 
 | Language | Repos | Share | Last week |
 |---|--:|--:|--:|
-| Python | 8 | 36% | 12 |
-| TypeScript | 3 | 14% | 8 |
-| JavaScript | 2 | 9% | 5 |
-| Rust | 2 | 9% | 2 |
-| Shell | 2 | 9% | 0 |
-| Go | 1 | 5% | 2 |
-| Jupyter Notebook | 1 | 5% | 0 |
-| HTML | 1 | 5% | 0 |
-| C# | 1 | 5% | 0 |
-| Java | 1 | 5% | 0 |
+| Python | 11 | 41% | 12 |
+| TypeScript | 3 | 11% | 8 |
+| JavaScript | 3 | 11% | 5 |
+| Rust | 2 | 7% | 2 |
+| Shell | 2 | 7% | 0 |
+| Go | 1 | 4% | 2 |
+| Jupyter Notebook | 1 | 4% | 0 |
+| HTML | 1 | 4% | 0 |
+| C# | 1 | 4% | 0 |
+| Java | 1 | 4% | 0 |
 
 #### Topics
 
@@ -56,37 +57,37 @@ Every morning a GitHub Actions workflow reads the GitHub trending page, looks up
 
 | Topic | Repos this week |
 |---|--:|
-| `claude-code` | 5 |
-| `mcp` | 4 |
-| `ai-agents` | 3 |
+| `mcp` | 8 |
+| `ai-agents` | 6 |
+| `claude-code` | 6 |
+| `agent-skills` | 4 |
 | `skills` | 3 |
 | `claude` | 3 |
-| `agent-skills` | 2 |
-| `codex` | 2 |
-| `ai-agent` | 2 |
-| `pentesting` | 2 |
-| `ai-penetration-testing` | 2 |
-| `cybersecurity` | 2 |
-| `chatgpt` | 2 |
+| `mcp-server` | 3 |
+| `ai-agent` | 3 |
+| `pentesting` | 3 |
+| `ai-penetration-testing` | 3 |
+| `antigravity` | 2 |
+| `kiro` | 2 |
 
 #### Most persistent AI repos
 
 | Repo | Language | Days trending | Stars gained | Total stars |
 |---|---|--:|--:|--:|
-| [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | 4 | 4,807 | 352,341 |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | 5 | 5,977 | 353,286 |
 | [openai/plugins](https://github.com/openai/plugins) | JavaScript | 4 | 3,236 | 12,122 |
 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | TypeScript | 3 | 8,037 | 109,165 |
 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Python | 3 | 5,722 | 19,484 |
 | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | HTML | 3 | 3,202 | 73,793 |
 | [obra/superpowers](https://github.com/obra/superpowers) | Shell | 3 | 1,872 | 340,566 |
+| [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | Python | 3 | 1,447 | 7,249 |
 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | JavaScript | 2 | 2,494 | 41,092 |
+| [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | TypeScript | 2 | 1,996 | 5,703 |
 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | Python | 2 | 1,347 | 272,944 |
-| [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | Python | 2 | 983 | 6,706 |
-| [Zaneris/passenger](https://github.com/Zaneris/passenger) | C# | 2 | 909 | 2,238 |
 
 ➡️ Last full weekly analysis: [2026-W50](reports/weekly/2026-W50.md) · [all reports](reports/weekly)
 
-_Tracking since 2026-10-01 · 77 day(s) of data · [raw data](data/trending.csv)_
+_Tracking since 2026-10-01 · 78 day(s) of data · [raw data](data/trending.csv)_
 <!-- TRACKER_END -->
 
 ## How it works
