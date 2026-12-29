@@ -7,30 +7,30 @@ Every morning a GitHub Actions workflow reads the GitHub trending page, looks up
 ## Live view
 
 <!-- TRACKER_START -->
-### 🔥 AI repos trending today · 2026-12-28
+### 🔥 AI repos trending today · 2026-12-29
 
-10 of 12 trending repositories are AI-related.
+10 of 11 trending repositories are AI-related.
 
 | # | Repo | Language | ⭐ today | ⭐ total | Topics |
 |--:|---|---|--:|--:|---|
-| 1 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon)<br><sub>Star Thysrael / Horizon 📡 Your personal AI news radar. Less noise, more signal. \| 用 AI 构建你…</sub> | Python | 1,579 | 21,932 | `aggregator` `feishu-bot` `llm` `mcp` |
-| 2 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)<br><sub>Star 0x0funky / agent-sprite-forge Agent skills that turn a request into 2D game art: char…</sub> | Python | 770 | 9,798 | `agent-skills` `antigravity` `claude-code` `codex` |
-| 3 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)<br><sub>Star Panniantong / Agent-Reach Give your AI agent eyes to see the entire internet. Read & …</sub> | Python | 1,913 | 127,743 | `agent-infrastructure` `ai-agent` `ai-search` `automation` |
-| 4 | [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills)<br><sub>Star sergebulaev / linkedin-skills Claude skills for LinkedIn. 12 Claude Code and Codex sk…</sub> | Python | 675 | 8,415 | `agent-skill` `agent-skills` `ai-agents` `ai-content` |
-| 6 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU)<br><sub>Star opendatalab / MinerU Transforms complex documents like PDFs and Office docs into LLM-…</sub> | Python | 963 | 87,683 | `ai4science` `document-analysis` `docx` `extract-data` |
-| 7 | [google-gemini/demolab](https://github.com/google-gemini/demolab)<br><sub>Star google-gemini / demolab Skills, prompts, and scripts used to build and reproduce Gemi…</sub> | JavaScript | 504 | 11,540 | – |
-| 8 | [openai/whisper](https://github.com/openai/whisper)<br><sub>Star openai / whisper Robust Speech Recognition via Large-Scale Weak Supervision</sub> | Python | 204 | 116,573 | – |
-| 10 | [agegr/pi-web](https://github.com/agegr/pi-web)<br><sub>Star agegr / pi-web Web UI for the pi coding agent</sub> | TypeScript | 200 | 9,686 | – |
-| 11 | [lusor-ai/lusor](https://github.com/lusor-ai/lusor)<br><sub>Star lusor-ai / lusor Bring agents to mobile. Deploy real iPhones and Android devices in t…</sub> | TypeScript | 58 | 2,114 | `android` `android-automation` `blood` `herdr-layout` |
-| 12 | [NVIDIA/warp](https://github.com/NVIDIA/warp)<br><sub>Star NVIDIA / warp A Python framework for GPU-accelerated simulation, robotics, and machin…</sub> | Python | 230 | 8,379 | `cuda` `differentiable-programming` `gpu` `gpu-acceleration` |
+| 1 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)<br><sub>Star 0x0funky / agent-sprite-forge Agent skills that turn a request into 2D game art: char…</sub> | Python | 1,492 | 11,769 | `agent-skills` `antigravity` `claude-code` `codex` |
+| 2 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon)<br><sub>Star Thysrael / Horizon 📡 Your personal AI news radar. Less noise, more signal. \| 用 AI 构建你…</sub> | Python | 1,853 | 23,142 | `aggregator` `feishu-bot` `llm` `mcp` |
+| 3 | [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat)<br><sub>Star thisnick / agent-wechat Open source WeChat client alternative for desktop, CLI, API &…</sub> | Rust | 841 | 4,541 | – |
+| 4 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)<br><sub>Star BitterSecurity / Decepticon Autonomous Hacking Agent for Red Team</sub> | Python | 1,546 | 29,018 | `agent` `ai` `ai-penetration-testing` `aof` |
+| 5 | [NVIDIA/warp](https://github.com/NVIDIA/warp)<br><sub>Star NVIDIA / warp A Python framework for GPU-accelerated simulation, robotics, and machin…</sub> | Python | 680 | 8,888 | `cuda` `differentiable-programming` `gpu` `gpu-acceleration` |
+| 6 | [lusor-ai/lusor](https://github.com/lusor-ai/lusor)<br><sub>Star lusor-ai / lusor Bring agents to mobile. Deploy real iPhones and Android devices in t…</sub> | TypeScript | 920 | 2,945 | `android` `android-automation` `blood` `herdr-layout` |
+| 8 | [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser)<br><sub>Star yushui2022 / Moltskin-Browser Open-source anti-detect fingerprint browser built on pa…</sub> | Python | 532 | 1,947 | `ai-agent` `anti-detect-browser` `browser-automation` `claude-code` |
+| 9 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)<br><sub>Star Panniantong / Agent-Reach Give your AI agent eyes to see the entire internet. Read & …</sub> | Python | 2,232 | 129,375 | `agent-infrastructure` `ai-agent` `ai-search` `automation` |
+| 10 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU)<br><sub>Star opendatalab / MinerU Transforms complex documents like PDFs and Office docs into LLM-…</sub> | Python | 1,071 | 88,791 | `ai4science` `document-analysis` `docx` `extract-data` |
+| 11 | [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills)<br><sub>Star sergebulaev / linkedin-skills Claude skills for LinkedIn. 12 Claude Code and Codex sk…</sub> | Python | 910 | 9,240 | `agent-skill` `agent-skills` `ai-agents` `ai-content` |
 
 ### 📊 This week so far · 2026-W53
 
 #### Summary
 
-- **10** distinct AI repos trended over 1 day(s) (last week: 50)
-- AI share of all trending slots: **83%** (+6 pts vs last week)
-- Dominant language: **Python** (70% of AI repos)
+- **13** distinct AI repos trended over 2 day(s) (last week: 50)
+- AI share of all trending slots: **87%** (+9 pts vs last week)
+- Dominant language: **Python** (69% of AI repos)
 - Rising topics: `llm-tools` (+1)
 
 #### Languages
@@ -39,9 +39,10 @@ Every morning a GitHub Actions workflow reads the GitHub trending page, looks up
 
 | Language | Repos | Share | Last week |
 |---|--:|--:|--:|
-| Python | 7 | 70% | 21 |
-| TypeScript | 2 | 20% | 14 |
-| JavaScript | 1 | 10% | 3 |
+| Python | 9 | 69% | 21 |
+| TypeScript | 2 | 15% | 14 |
+| JavaScript | 1 | 8% | 3 |
+| Rust | 1 | 8% | 4 |
 
 #### Topics
 
@@ -49,37 +50,37 @@ Every morning a GitHub Actions workflow reads the GitHub trending page, looks up
 
 | Topic | Repos this week |
 |---|--:|
-| `claude-code` | 3 |
-| `mcp` | 2 |
+| `claude-code` | 4 |
+| `mcp` | 3 |
 | `agent-skills` | 2 |
 | `llm-tools` | 2 |
+| `ai-agent` | 2 |
 | `news` | 1 |
-| `personal-assistant` | 1 |
 | `webhook` | 1 |
-| `feishu-bot` | 1 |
 | `openclaw` | 1 |
+| `feishu-bot` | 1 |
 | `aggregator` | 1 |
-| `grok` | 1 |
-| `grok-build` | 1 |
+| `personal-assistant` | 1 |
+| `codex` | 1 |
 
 #### Most persistent AI repos
 
 | Repo | Language | Days trending | Stars gained | Total stars |
 |---|---|--:|--:|--:|
-| [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | Python | 1 | 1,913 | 127,743 |
-| [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | Python | 1 | 1,579 | 21,932 |
-| [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | Python | 1 | 963 | 87,683 |
-| [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | Python | 1 | 770 | 9,798 |
-| [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | Python | 1 | 675 | 8,415 |
-| [google-gemini/demolab](https://github.com/google-gemini/demolab) | JavaScript | 1 | 504 | 11,540 |
-| [NVIDIA/warp](https://github.com/NVIDIA/warp) | Python | 1 | 230 | 8,379 |
-| [openai/whisper](https://github.com/openai/whisper) | Python | 1 | 204 | 116,573 |
-| [agegr/pi-web](https://github.com/agegr/pi-web) | TypeScript | 1 | 200 | 9,686 |
-| [lusor-ai/lusor](https://github.com/lusor-ai/lusor) | TypeScript | 1 | 58 | 2,114 |
+| [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | Python | 2 | 4,145 | 129,375 |
+| [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | Python | 2 | 3,432 | 23,142 |
+| [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | Python | 2 | 2,262 | 11,769 |
+| [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | Python | 2 | 2,034 | 88,791 |
+| [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | Python | 2 | 1,585 | 9,240 |
+| [lusor-ai/lusor](https://github.com/lusor-ai/lusor) | TypeScript | 2 | 978 | 2,945 |
+| [NVIDIA/warp](https://github.com/NVIDIA/warp) | Python | 2 | 910 | 8,888 |
+| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Python | 1 | 1,546 | 29,018 |
+| [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) | Rust | 1 | 841 | 4,541 |
+| [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) | Python | 1 | 532 | 1,947 |
 
 ➡️ Last full weekly analysis: [2026-W52](reports/weekly/2026-W52.md) · [all reports](reports/weekly)
 
-_Tracking since 2026-10-01 · 86 day(s) of data · [raw data](data/trending.csv)_
+_Tracking since 2026-10-01 · 87 day(s) of data · [raw data](data/trending.csv)_
 <!-- TRACKER_END -->
 
 ## How it works
