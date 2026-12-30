@@ -7,31 +7,32 @@ Every morning a GitHub Actions workflow reads the GitHub trending page, looks up
 ## Live view
 
 <!-- TRACKER_START -->
-### 🔥 AI repos trending today · 2026-12-29
+### 🔥 AI repos trending today · 2026-12-30
 
 10 of 11 trending repositories are AI-related.
 
 | # | Repo | Language | ⭐ today | ⭐ total | Topics |
 |--:|---|---|--:|--:|---|
-| 1 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)<br><sub>Star 0x0funky / agent-sprite-forge Agent skills that turn a request into 2D game art: char…</sub> | Python | 1,492 | 11,769 | `agent-skills` `antigravity` `claude-code` `codex` |
-| 2 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon)<br><sub>Star Thysrael / Horizon 📡 Your personal AI news radar. Less noise, more signal. \| 用 AI 构建你…</sub> | Python | 1,853 | 23,142 | `aggregator` `feishu-bot` `llm` `mcp` |
-| 3 | [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat)<br><sub>Star thisnick / agent-wechat Open source WeChat client alternative for desktop, CLI, API &…</sub> | Rust | 841 | 4,541 | – |
-| 4 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)<br><sub>Star BitterSecurity / Decepticon Autonomous Hacking Agent for Red Team</sub> | Python | 1,546 | 29,018 | `agent` `ai` `ai-penetration-testing` `aof` |
-| 5 | [NVIDIA/warp](https://github.com/NVIDIA/warp)<br><sub>Star NVIDIA / warp A Python framework for GPU-accelerated simulation, robotics, and machin…</sub> | Python | 680 | 8,888 | `cuda` `differentiable-programming` `gpu` `gpu-acceleration` |
-| 6 | [lusor-ai/lusor](https://github.com/lusor-ai/lusor)<br><sub>Star lusor-ai / lusor Bring agents to mobile. Deploy real iPhones and Android devices in t…</sub> | TypeScript | 920 | 2,945 | `android` `android-automation` `blood` `herdr-layout` |
-| 8 | [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser)<br><sub>Star yushui2022 / Moltskin-Browser Open-source anti-detect fingerprint browser built on pa…</sub> | Python | 532 | 1,947 | `ai-agent` `anti-detect-browser` `browser-automation` `claude-code` |
-| 9 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)<br><sub>Star Panniantong / Agent-Reach Give your AI agent eyes to see the entire internet. Read & …</sub> | Python | 2,232 | 129,375 | `agent-infrastructure` `ai-agent` `ai-search` `automation` |
-| 10 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU)<br><sub>Star opendatalab / MinerU Transforms complex documents like PDFs and Office docs into LLM-…</sub> | Python | 1,071 | 88,791 | `ai4science` `document-analysis` `docx` `extract-data` |
-| 11 | [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills)<br><sub>Star sergebulaev / linkedin-skills Claude skills for LinkedIn. 12 Claude Code and Codex sk…</sub> | Python | 910 | 9,240 | `agent-skill` `agent-skills` `ai-agents` `ai-content` |
+| 1 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)<br><sub>Star 0x0funky / agent-sprite-forge Agent skills that turn a request into 2D game art: char…</sub> | Python | 2,086 | 14,018 | `agent-skills` `antigravity` `claude-code` `codex` |
+| 2 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)<br><sub>Star BitterSecurity / Decepticon Autonomous Hacking Agent for Red Team</sub> | Python | 2,508 | 31,061 | `agent` `ai` `ai-penetration-testing` `aof` |
+| 3 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon)<br><sub>Star Thysrael / Horizon 📡 Your personal AI news radar. Less noise, more signal. \| 用 AI 构建你…</sub> | Python | 1,197 | 24,260 | `aggregator` `feishu-bot` `llm` `mcp` |
+| 4 | [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat)<br><sub>Star thisnick / agent-wechat Open source WeChat client alternative for desktop, CLI, API &…</sub> | Rust | 1,877 | 5,625 | – |
+| 5 | [shinyobjectz/raea](https://github.com/shinyobjectz/raea)<br><sub>Star shinyobjectz / raea Render Anything Engine: tell your AI what to make. Videos, motion…</sub> | TypeScript | 295 | 8,492 | `3d` `agent-skills` `ai-agents` `ai-video` |
+| 6 | [infiniflow/ragflow](https://github.com/infiniflow/ragflow)<br><sub>Star infiniflow / ragflow RAGFlow is an agent-native database: a Retrieval-Augmented Gener…</sub> | Go | 280 | 96,925 | `agent-harness` `agent-native-database` `agentic-ai` `agentic-retrieval` |
+| 7 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)<br><sub>Star Panniantong / Agent-Reach Give your AI agent eyes to see the entire internet. Read & …</sub> | Python | 1,676 | 130,851 | `agent-infrastructure` `ai-agent` `ai-search` `automation` |
+| 8 | [mattpocock/skills](https://github.com/mattpocock/skills)<br><sub>Sponsor Star mattpocock / skills Skills for Real Engineers. Straight from my .agents direc…</sub> | Shell | 1,134 | 361,480 | – |
+| 9 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable)<br><sub>Star pbakaus / impeccable The design vocabulary for your coding agent. Steer with polish a…</sub> | Rust | 561 | 133,382 | `agent-skills` `ai` `anti-slop` `design` |
+| 11 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)<br><sub>Star NousResearch / hermes-agent The agent that grows with you</sub> | Python | 390 | 277,788 | `ai` `ai-agent` `ai-agents` `anthropic` |
 
 ### 📊 This week so far · 2026-W53
 
 #### Summary
 
-- **13** distinct AI repos trended over 2 day(s) (last week: 50)
-- AI share of all trending slots: **87%** (+9 pts vs last week)
-- Dominant language: **Python** (69% of AI repos)
-- Rising topics: `llm-tools` (+1)
+- **18** distinct AI repos trended over 3 day(s) (last week: 50)
+- AI share of all trending slots: **88%** (+11 pts vs last week)
+- Dominant language: **Python** (56% of AI repos)
+- Rising topics: `gpu` (+2), `llm-tools` (+1)
+- New this week: `gpu`
 
 #### Languages
 
@@ -39,10 +40,12 @@ Every morning a GitHub Actions workflow reads the GitHub trending page, looks up
 
 | Language | Repos | Share | Last week |
 |---|--:|--:|--:|
-| Python | 9 | 69% | 21 |
-| TypeScript | 2 | 15% | 14 |
-| JavaScript | 1 | 8% | 3 |
-| Rust | 1 | 8% | 4 |
+| Python | 10 | 56% | 21 |
+| TypeScript | 3 | 17% | 14 |
+| Rust | 2 | 11% | 4 |
+| JavaScript | 1 | 6% | 3 |
+| Go | 1 | 6% | 1 |
+| Shell | 1 | 6% | 0 |
 
 #### Topics
 
@@ -50,37 +53,37 @@ Every morning a GitHub Actions workflow reads the GitHub trending page, looks up
 
 | Topic | Repos this week |
 |---|--:|
-| `claude-code` | 4 |
+| `claude-code` | 6 |
+| `agent-skills` | 4 |
+| `ai-agents` | 4 |
 | `mcp` | 3 |
-| `agent-skills` | 2 |
+| `ai-agent` | 3 |
+| `codex` | 2 |
 | `llm-tools` | 2 |
-| `ai-agent` | 2 |
-| `news` | 1 |
-| `webhook` | 1 |
-| `openclaw` | 1 |
+| `anthropic` | 2 |
+| `gpu` | 2 |
 | `feishu-bot` | 1 |
-| `aggregator` | 1 |
-| `personal-assistant` | 1 |
-| `codex` | 1 |
+| `openclaw` | 1 |
+| `news` | 1 |
 
 #### Most persistent AI repos
 
 | Repo | Language | Days trending | Stars gained | Total stars |
 |---|---|--:|--:|--:|
-| [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | Python | 2 | 4,145 | 129,375 |
-| [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | Python | 2 | 3,432 | 23,142 |
-| [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | Python | 2 | 2,262 | 11,769 |
+| [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | Python | 3 | 5,821 | 130,851 |
+| [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | Python | 3 | 4,629 | 24,260 |
+| [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | Python | 3 | 4,348 | 14,018 |
+| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Python | 2 | 4,054 | 31,061 |
+| [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) | Rust | 2 | 2,718 | 5,625 |
 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | Python | 2 | 2,034 | 88,791 |
 | [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | Python | 2 | 1,585 | 9,240 |
 | [lusor-ai/lusor](https://github.com/lusor-ai/lusor) | TypeScript | 2 | 978 | 2,945 |
 | [NVIDIA/warp](https://github.com/NVIDIA/warp) | Python | 2 | 910 | 8,888 |
-| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Python | 1 | 1,546 | 29,018 |
-| [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) | Rust | 1 | 841 | 4,541 |
-| [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) | Python | 1 | 532 | 1,947 |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | 1 | 1,134 | 361,480 |
 
 ➡️ Last full weekly analysis: [2026-W52](reports/weekly/2026-W52.md) · [all reports](reports/weekly)
 
-_Tracking since 2026-10-01 · 87 day(s) of data · [raw data](data/trending.csv)_
+_Tracking since 2026-10-01 · 88 day(s) of data · [raw data](data/trending.csv)_
 <!-- TRACKER_END -->
 
 ## How it works
