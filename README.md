@@ -7,35 +7,30 @@ Every morning a GitHub Actions workflow reads the GitHub trending page, looks up
 ## Live view
 
 <!-- TRACKER_START -->
-### 🔥 AI repos trending today · 2026-12-31
+### 🔥 AI repos trending today · 2027-01-01
 
-13 of 16 trending repositories are AI-related.
+8 of 11 trending repositories are AI-related.
 
 | # | Repo | Language | ⭐ today | ⭐ total | Topics |
 |--:|---|---|--:|--:|---|
-| 2 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)<br><sub>Star 0x0funky / agent-sprite-forge Agent skills that turn a request into 2D game art: char…</sub> | Python | 2,326 | 15,331 | `agent-skills` `antigravity` `claude-code` `codex` |
-| 3 | [mattpocock/skills](https://github.com/mattpocock/skills)<br><sub>Sponsor Star mattpocock / skills Skills for Real Engineers. Straight from my .agents direc…</sub> | Shell | 1,689 | 362,919 | – |
-| 4 | [OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM)<br><sub>Star OpenBMB / VoxCPM VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Crea…</sub> | Python | 495 | 47,014 | `audio` `deeplearning` `minicpm` `multilingual` |
-| 5 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable)<br><sub>Star pbakaus / impeccable The design vocabulary for your coding agent. Steer with polish a…</sub> | Rust | 1,065 | 134,377 | `agent-skills` `ai` `anti-slop` `design` |
-| 6 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)<br><sub>Star BitterSecurity / Decepticon Autonomous Hacking Agent for Red Team</sub> | Python | 2,052 | 32,596 | `agent` `ai` `ai-penetration-testing` `aof` |
-| 7 | [infiniflow/ragflow](https://github.com/infiniflow/ragflow)<br><sub>Star infiniflow / ragflow RAGFlow is an agent-native database: a Retrieval-Augmented Gener…</sub> | Go | 635 | 97,402 | `agent-harness` `agent-native-database` `agentic-ai` `agentic-retrieval` |
-| 8 | [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat)<br><sub>Star thisnick / agent-wechat Paused. Updates: thisnick.me/updates</sub> | HTML | 1,024 | 5,824 | – |
-| 9 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills)<br><sub>Sponsor Star coreyhaines31 / marketingskills Marketing skills for Claude Code and AI agent…</sub> | JavaScript | 313 | 70,223 | `agent-skills` `ai-agents` `ai-seo` `claude` |
-| 10 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU)<br><sub>Star opendatalab / MinerU Transforms complex documents like PDFs and Office docs into LLM-…</sub> | Python | 403 | 90,115 | `ai4science` `document-analysis` `docx` `extract-data` |
-| 11 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)<br><sub>Star firecrawl / firecrawl Firecrawl is the knowledge infrastructure to make your agents s…</sub> | TypeScript | 515 | 226,785 | `ai` `ai-agents` `ai-crawler` `ai-scraping` |
-| 12 | [obra/superpowers](https://github.com/obra/superpowers)<br><sub>Sponsor Star obra / superpowers An agentic skills framework & software development methodo…</sub> | Shell | 541 | 346,363 | `ai` `brainstorming` `coding` `obra` |
-| 14 | [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser)<br><sub>Star yushui2022 / Moltskin-Browser Open-source anti-detect fingerprint browser built on pa…</sub> | Python | 520 | 3,031 | `ai-agent` `anti-detect-browser` `browser-automation` `claude-code` |
-| 15 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)<br><sub>Star NousResearch / hermes-agent The agent that grows with you</sub> | Python | 776 | 278,435 | `ai` `ai-agent` `ai-agents` `anthropic` |
+| 1 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)<br><sub>Star 0x0funky / agent-sprite-forge Agent skills that turn a request into 2D game art: char…</sub> | Python | 1,260 | 16,289 | `agent-skills` `antigravity` `claude-code` `codex` |
+| 2 | [mattpocock/skills](https://github.com/mattpocock/skills)<br><sub>Sponsor Star mattpocock / skills Skills for Real Engineers. Straight from my .agents direc…</sub> | Shell | 1,489 | 363,952 | – |
+| 3 | [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon)<br><sub>Star KeygraphHQ / shannon Shannon is an AI pentester for web applications and APIs. It ana…</sub> | TypeScript | 207 | 56,155 | `ai-penetration-testing` `ai-security` `api-security` `appsec` |
+| 4 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU)<br><sub>Star opendatalab / MinerU Transforms complex documents like PDFs and Office docs into LLM-…</sub> | Python | 968 | 90,827 | `ai4science` `document-analysis` `docx` `extract-data` |
+| 6 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)<br><sub>Star firecrawl / firecrawl Firecrawl is the knowledge infrastructure to make your agents s…</sub> | TypeScript | 1,189 | 227,670 | `ai` `ai-agents` `ai-crawler` `ai-scraping` |
+| 7 | [shinyobjectz/raea](https://github.com/shinyobjectz/raea)<br><sub>Star shinyobjectz / raea Render Anything Engine: tell your AI what to make. Videos, motion…</sub> | TypeScript | 318 | 9,967 | `3d` `agent-skills` `ai-agents` `ai-video` |
+| 8 | [hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet)<br><sub>Star hatchet-dev / hatchet 🪓 An orchestration engine for background tasks, AI agents, and …</sub> | Go | 35 | 8,870 | `concurrency` `dag` `distributed` `distributed-systems` |
+| 9 | [bytedance/deer-flow](https://github.com/bytedance/deer-flow)<br><sub>Star bytedance / deer-flow An open-source long-horizon SuperAgent harness that researches,…</sub> | Python | 376 | 88,463 | `agent` `agentic` `agentic-framework` `agentic-workflow` |
 
 ### 📊 This week so far · 2026-W53
 
 #### Summary
 
-- **22** distinct AI repos trended over 4 day(s) (last week: 50)
-- AI share of all trending slots: **86%** (+8 pts vs last week)
-- Dominant language: **Python** (50% of AI repos)
-- Rising topics: `ai-search` (+2), `gpu` (+2), `web-scraper` (+2), `cursor` (+1), `llm-tools` (+1)
-- New this week: `ai-search`, `web-scraper`, `gpu`
+- **25** distinct AI repos trended over 5 day(s) (last week: 50)
+- AI share of all trending slots: **84%** (+6 pts vs last week)
+- Dominant language: **Python** (48% of AI repos)
+- Rising topics: `ai-penetration-testing` (+2), `ai-search` (+2), `gpu` (+2), `langgraph` (+2), `nodejs` (+2)
+- New this week: `web-scraper`, `ai-search`, `gpu`, `pentesting`, `ai-penetration-testing`, `langgraph`
 
 #### Languages
 
@@ -43,13 +38,13 @@ Every morning a GitHub Actions workflow reads the GitHub trending page, looks up
 
 | Language | Repos | Share | Last week |
 |---|--:|--:|--:|
-| Python | 11 | 50% | 21 |
-| TypeScript | 4 | 18% | 14 |
-| JavaScript | 2 | 9% | 3 |
-| Shell | 2 | 9% | 0 |
-| HTML | 1 | 5% | 2 |
-| Go | 1 | 5% | 1 |
-| Rust | 1 | 5% | 4 |
+| Python | 12 | 48% | 21 |
+| TypeScript | 5 | 20% | 14 |
+| JavaScript | 2 | 8% | 3 |
+| Go | 2 | 8% | 1 |
+| Shell | 2 | 8% | 0 |
+| HTML | 1 | 4% | 2 |
+| Rust | 1 | 4% | 4 |
 
 #### Topics
 
@@ -58,36 +53,36 @@ Every morning a GitHub Actions workflow reads the GitHub trending page, looks up
 | Topic | Repos this week |
 |---|--:|
 | `claude-code` | 7 |
-| `ai-agents` | 6 |
+| `ai-agents` | 7 |
 | `agent-skills` | 5 |
 | `mcp` | 3 |
 | `codex` | 3 |
 | `ai-agent` | 3 |
+| `cursor` | 2 |
+| `web-scraper` | 2 |
 | `ai-search` | 2 |
 | `llm-tools` | 2 |
-| `web-scraper` | 2 |
-| `cursor` | 2 |
+| `skill-md` | 2 |
 | `anthropic` | 2 |
-| `claude-skills` | 2 |
 
 #### Most persistent AI repos
 
 | Repo | Language | Days trending | Stars gained | Total stars |
 |---|---|--:|--:|--:|
-| [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | Python | 4 | 6,674 | 15,331 |
+| [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | Python | 5 | 7,934 | 16,289 |
+| [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | Python | 4 | 3,405 | 90,827 |
 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Python | 3 | 6,106 | 32,596 |
 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | Python | 3 | 5,821 | 130,851 |
 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | Python | 3 | 4,629 | 24,260 |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | 3 | 4,312 | 363,952 |
 | [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) | HTML | 3 | 3,742 | 5,824 |
-| [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | Python | 3 | 2,437 | 90,115 |
-| [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | 2 | 2,823 | 362,919 |
+| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | TypeScript | 2 | 1,704 | 227,670 |
 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Rust | 2 | 1,626 | 134,377 |
 | [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | Python | 2 | 1,585 | 9,240 |
-| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | Python | 2 | 1,166 | 278,435 |
 
 ➡️ Last full weekly analysis: [2026-W52](reports/weekly/2026-W52.md) · [all reports](reports/weekly)
 
-_Tracking since 2026-10-01 · 89 day(s) of data · [raw data](data/trending.csv)_
+_Tracking since 2026-10-01 · 90 day(s) of data · [raw data](data/trending.csv)_
 <!-- TRACKER_END -->
 
 ## How it works
